@@ -14,7 +14,7 @@
   <a href="https://dioganos.github.io/#some-work"><img src="./assets/istanbul.svg" width="100%" alt="Pıtır, a young pigeon, by the window in Istanbul at sunset. Open my playable ad gallery." title="Pıtır · Watch my playable ads"></a>
 </p>
 
-### <img src="./assets/pitir.svg" width="24" alt="" title="Pıtır"> About me
+### <img src="./assets/pitir.svg" width="24" align="absmiddle" alt="" title="Pıtır"> About me
 
 I’m Emircan. I build web and mobile games in Istanbul.
 
@@ -37,7 +37,7 @@ Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### <img src="./assets/current.svg" width="24" alt=""> Current projects
+### <img src="./assets/current.svg" width="24" align="absmiddle" alt=""> Current projects
 
 **Wrapper** · A desktop app that brings my AI coding sessions from different projects into one window.
 
@@ -47,7 +47,7 @@ Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
 
 <a href="https://github.com/Dioganos/bauntek-2026-unity-egitimi"><img src="./assets/bauntek.svg" width="38%" align="right" alt="BAUNTEK 2026 · Unity game development workshop"></a>
 
-### <img src="./assets/books.svg" width="24" alt=""> Teaching material
+### <img src="./assets/books.svg" width="24" align="absmiddle" alt=""> Teaching material
 
 I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://github.com/Dioganos/bauntek-2026-unity-egitimi), a two-day workshop at Balıkesir Teknokent. The project includes eight demo scenes, from building a health bar to animating water with shaders.
 
@@ -57,17 +57,21 @@ I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://gi
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### <img src="./assets/stack.svg" width="24" alt=""> Tech stack
+### <img src="./assets/stack.svg" width="24" align="absmiddle" alt=""> Tech stack
 
-<table>
+<div align="center">
+
+<table align="center">
 <tr><td><strong>Games</strong></td><td><code>Unity 6</code> <code>C#</code> <code>URP</code> <code>Shader Graph</code> <code>DOTween</code></td></tr>
 <tr><td><strong>Web &amp; playables</strong></td><td><code>TypeScript</code> <code>PixiJS</code> <code>Three.js</code> <code>GSAP</code> <code>GLSL</code> <code>Playworks / Luna</code></td></tr>
 <tr><td><strong>Desktop</strong></td><td><code>Rust</code> <code>Tauri</code></td></tr>
 </table>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/Dioganos?tab=repositories"><img src="./assets/languages.svg" width="551" alt="Primary languages of 25 public non-fork repositories in December 2026. HTML 9, JavaScript 4, Python 4, C# 3, Java 3, C++ 1, TypeScript 1."></a>
 </p>
+
+</div>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
