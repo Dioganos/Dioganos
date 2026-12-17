@@ -71,7 +71,7 @@ I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://gi
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-<p align="left">
+<p align="center">
   <a href="https://www.youtube.com/watch?v=xy3AcmW0lrQ"><img src="./assets/now-playing.svg" width="360" alt="Now playing · Djo — End of Beginning on YouTube"></a>
 </p>
 
