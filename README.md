@@ -1,4 +1,4 @@
-<h1 align="center">Mehmet Emircan Dede</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/name-dark.svg"><img src="./assets/type/name-light.svg" width="440" align="absmiddle" alt="Mehmet Emircan Dede"></picture></h1>
 
 <p align="center">
   <strong>Game Developer</strong> · Playable Ads · Unity
@@ -14,7 +14,7 @@
   <a href="https://dioganos.github.io/#some-work"><img src="./assets/istanbul.svg" width="100%" alt="Pıtır, a young pigeon, by the window in Istanbul at sunset. Open my playable ad gallery." title="Pıtır · Watch my playable ads"></a>
 </p>
 
-### <img src="./assets/pitir.svg" width="24" align="absmiddle" alt="" title="Pıtır"> About me
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/about-dark.svg"><img src="./assets/type/about-light.svg" width="142" align="absmiddle" alt="About me"></picture>
 
 I’m Emircan. I build web and mobile games in Istanbul.
 
@@ -37,7 +37,7 @@ Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### <img src="./assets/current.svg" width="24" align="absmiddle" alt=""> Current projects
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/projects-dark.svg"><img src="./assets/type/projects-light.svg" width="249" align="absmiddle" alt="Current projects"></picture>
 
 **Wrapper** · A desktop app that brings my AI coding sessions from different projects into one window.
 
@@ -47,7 +47,7 @@ Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
 
 <a href="https://github.com/Dioganos/bauntek-2026-unity-egitimi"><img src="./assets/bauntek.svg" width="38%" align="right" alt="BAUNTEK 2026 · Unity game development workshop"></a>
 
-### <img src="./assets/books.svg" width="24" align="absmiddle" alt=""> Teaching material
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/teaching-dark.svg"><img src="./assets/type/teaching-light.svg" width="136" align="absmiddle" alt="Teaching"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/material-dark.svg"><img src="./assets/type/material-light.svg" width="105" align="absmiddle" alt="material"></picture>
 
 I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://github.com/Dioganos/bauntek-2026-unity-egitimi), a two-day workshop at Balıkesir Teknokent. The project includes eight demo scenes, from building a health bar to animating water with shaders.
 
@@ -57,7 +57,7 @@ I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://gi
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### <img src="./assets/stack.svg" width="24" align="absmiddle" alt=""> Tech stack
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/type/tech-dark.svg"><img src="./assets/type/tech-light.svg" width="165" align="absmiddle" alt="Tech stack"></picture>
 
 <div align="center">
 
