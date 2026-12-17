@@ -65,13 +65,13 @@ I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://gi
 <tr><td><strong>Desktop</strong></td><td><code>Rust</code> <code>Tauri</code></td></tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Dioganos?tab=repositories"><img src="./assets/languages.svg" width="410" alt="Primary languages of 25 public non-fork repositories in December 2026. HTML 9, JavaScript 4, Python 4, C# 3, Java 3, C++ 1, TypeScript 1."></a>
+<p align="left">
+  <a href="https://github.com/Dioganos?tab=repositories"><img src="./assets/languages.svg" width="551" alt="Primary languages of 25 public non-fork repositories in December 2026. HTML 9, JavaScript 4, Python 4, C# 3, Java 3, C++ 1, TypeScript 1."></a>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-<p align="center">
+<p align="left">
   <a href="https://www.youtube.com/watch?v=xy3AcmW0lrQ"><img src="./assets/now-playing.svg" width="360" alt="Now playing · Djo — End of Beginning on YouTube"></a>
 </p>
 
