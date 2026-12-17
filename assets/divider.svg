@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 28" width="1728" height="56" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="dusk">
+      <stop stop-color="#7060a4" stop-opacity=".18"/>
+      <stop offset=".36" stop-color="#9080bf" stop-opacity=".6"/>
+      <stop offset=".76" stop-color="#ce7f9a" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffaf70"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="100%">
+      <stop stop-color="#ffdd85"/>
+      <stop offset="1" stop-color="#ff896c"/>
+    </linearGradient>
+    <g id="shore">
+      <path fill="url(#dusk)" d="M0 13h4v2H0zm9 0h7v2H9zm12 0h12v2H21zm17 0h294v2H38zm298 0h19v2h-19zm23 0h8v2h-8zm13 0h3v2h-3zm27 0h16v2h-16z"/>
+      <path fill="#a886c0" d="M344 9h12v2h-12zm-24 8h22v2h-22z" opacity=".5"/>
+      <path fill="#e08c8e" d="M363 17h12v2h-12zm33-8h7v2h-7zm8 8h9v2h-9z"/>
+      <path fill="#ffb773" d="M385 8h2v4h2v1h3v2h-3v1h-2v4h-2v-4h-2v-1h-3v-2h3v-1h2z"/>
+      <path fill="#fff1bb" d="M385 12h2v4h-2z"/>
+    </g>
+  </defs>
+  <use href="#shore"/>
+  <use href="#shore" transform="translate(864 0) scale(-1 1)"/>
+  <path fill="url(#sun)" d="M422 13V9h2V6h3V4h10v2h3v3h2v4z"/>
+  <path fill="#ffcb7c" d="M419 13h26v2h-26z"/>
+  <path fill="#ee8c80" d="M417 17h9v2h-9zm20 0h10v2h-10z"/>
+  <path fill="#a782b2" d="M422 21h6v2h-6zm14 0h6v2h-6z"/>
+  <path fill="#ffbd75" d="M428 17h7v2h-7zm2 4h4v2h-4zm1 4h2v1h-2z"/>
+</svg>

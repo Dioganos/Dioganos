@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 40" width="720" height="80" role="img" aria-label="Now playing · Djo — End of Beginning">
+<title>Now playing · Djo — End of Beginning</title>
+<path fill="#554971" d="M6 0H354V3H357V6H360V34H357V37H354V40H6V37H3V34H0V6H3V3H6Z"/><path fill="#211f35" d="M7 1H353V4H356V7H359V33H356V36H353V39H7V36H4V33H1V7H4V4H7Z"/><rect x="13" y="12" width="22" height="16" rx="4" fill="#ff4652"/><path fill="#ffffff" d="M22 16L29 20 22 24Z"/><text x="44" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#d2c9e7" letter-spacing="1">NOW PLAYING</text>
+<rect x="136" y="10" width="1" height="20" fill="#544966"/><text x="149" y="25" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="650" fill="#fff7ec" >Djo — End of Beginning</text>
+<path fill="#ffbc72" d="M323 18h3v8h-3ZM328 13h3v13h-3ZM333 16h3v10h-3ZM338 11h3v15h-3ZM343 19h3v7h-3Z"/>
+</svg>

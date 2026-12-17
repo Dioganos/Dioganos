@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="136" viewBox="0 0 100 34" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<g transform="translate(1 0)">
+<path fill="#be6846" d="M6 0H92v3h3v3h3v22h-3v3h-3v3H6v-3H3v-3H0V6H3V3H6Z"/>
+</g>
+<g transform="translate(1 0)">
+<path fill="#ffda9b" d="M6 0H92v3h3v3h3v19h-3v3h-3v3H6v-3H3v-3H0V6H3V3H6Z"/>
+</g>
+<g transform="translate(2 1)">
+<path fill="#ffbb71" d="M6 0H90v3h3v3h3v17h-3v3h-3v3H6v-3H3v-3H0V6H3V3H6Z"/>
+</g>
+<g transform="translate(10 11)">
+<path fill="#31233b" d="M2 0h6v1h-6ZM12 0h6v1h-6ZM1 1h18v1h-18ZM1 2h3v1h-3ZM6 2h10v1h-10ZM17 2h2v1h-2ZM0 3h5v1h-5ZM7 3h8v1h-8ZM17 3h3v1h-3ZM0 4h3v1h-3ZM7 4h4v1h-4ZM13 4h7v1h-7ZM0 5h3v1h-3ZM7 5h4v1h-4ZM13 5h7v1h-7ZM0 6h5v1h-5ZM7 6h13v1h-13ZM0 7h8v1h-8ZM12 7h8v1h-8ZM0 8h6v1h-6ZM14 8h6v1h-6ZM1 9h3v1h-3ZM16 9h3v1h-3Z"/><path fill="#ffda96" d="M4 2h2v1h-2ZM5 3h2v1h-2ZM3 4h4v1h-4ZM3 5h4v1h-4ZM5 6h2v1h-2Z"/><path fill="#ed765a" d="M16 2h1v1h-1ZM15 3h2v1h-2Z"/><path fill="#7ed4b5" d="M11 4h2v1h-2ZM11 5h2v1h-2Z"/>
+</g>
+<text x="62" y="20.3" fill="#2a1c32" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="13" text-anchor="middle">Portfolio</text></svg>

@@ -1,21 +1,78 @@
-<a href="https://dioganos.github.io/">
-  <img src="https://dioganos.github.io/img/playables-hero.webp" alt="Playable ads by Dioganos" width="100%" />
-</a>
+<h1 align="center">Mehmet Emircan Dede</h1>
 
-# Hi, I'm Mehmet Emircan Dede
+<p align="center">
+  <strong>Game Developer</strong> · Playable Ads · Unity
+</p>
 
-**Game Developer — Playable Ads, HTML5 & Unity · Istanbul**
+<p align="center">
+  <a href="https://dioganos.github.io/"><img src="./assets/portfolio.svg" width="100" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mehmet-emircan-dede"><img src="./assets/linkedin.svg" width="96" alt="LinkedIn"></a>
+  <a href="mailto:m.emircan.dede34@gmail.com"><img src="./assets/email.svg" width="80" alt="Email"></a>
+</p>
 
-<a href="https://dioganos.github.io/">
-  <img src="https://img.shields.io/badge/🎮_Portfolio-dioganos.github.io-ff6b35?style=for-the-badge" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/mehmet-emircan-dede">
-  <img src="https://img.shields.io/badge/LinkedIn-Mehmet_Emircan_Dede-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:m.emircan.dede34@gmail.com">
-  <img src="https://img.shields.io/badge/Email-m.emircan.dede34%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<p align="center">
+  <a href="https://dioganos.github.io/#some-work"><img src="./assets/istanbul.svg" width="100%" alt="Pıtır, a young pigeon, by the window in Istanbul at sunset. Open my playable ad gallery." title="Pıtır · Watch my playable ads"></a>
+</p>
 
-- 100+ playable ads and variants for 30+ clients at Playable Factory.
-- Currently building VariantForge (AI creative variants), Playdone (playable ad production tool), Lumyth (in-browser shader & 3D studio) and Unity games.
-- Stack: PixiJS · Three.js · GSAP · Unity · C# · TypeScript · GLSL · Playworks / Luna
+### <img src="./assets/pitir.svg" width="24" alt="" title="Pıtır"> About me
+
+I’m Emircan. I build web and mobile games in Istanbul.
+
+At **Playable Factory**, I built **100+ playable ads and variants** for over 30 clients, including Peak Games, Zynga and Voodoo. [Watch gameplay clips ↗](https://dioganos.github.io/#some-work)
+
+I worked with **2KEK Games** on [**VARDIA** (Steam ↗)](https://store.steampowered.com/app/2633340/VARDIA/), a psychological horror game set in a roadside motel.
+
+<details>
+<summary>Türkçe</summary>
+
+Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
+
+**Playable Factory**’de Peak Games, Zynga ve Voodoo dahil 30’dan fazla müşteri için **100’ün üzerinde oynanabilir reklam ve varyant** hazırladım. [Oynanış videolarını izle ↗](https://dioganos.github.io/#some-work)
+
+**2KEK Games** ekibiyle yol kenarındaki bir motelde geçen psikolojik korku oyunu [**VARDIA** (Steam ↗)](https://store.steampowered.com/app/2633340/VARDIA/) üzerinde çalıştım.
+
+**Wrapper**, farklı projelerdeki yapay zekâ oturumlarımı tek pencerede yönettiğim bir masaüstü uygulaması. **Plushie Sort** ise iplikleri sıralayıp peluş oyuncaklar ördüğün bir bulmaca oyunu.
+
+</details>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+### <img src="./assets/current.svg" width="24" alt=""> Current projects
+
+**Wrapper** · A desktop app that brings my AI coding sessions from different projects into one window.
+
+**Plushie Sort** · A cozy yarn-sorting game with knit shaders.
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+### <img src="./assets/books.svg" width="24" alt=""> Teaching material
+
+<a href="https://github.com/Dioganos/bauntek-2026-unity-egitimi"><img src="./assets/bauntek.svg" width="38%" align="right" alt="BAUNTEK 2026 · Unity game development workshop"></a>
+
+I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://github.com/Dioganos/bauntek-2026-unity-egitimi), a two-day workshop at Balıkesir Teknokent. The project includes eight demo scenes, from building a health bar to animating water with shaders.
+
+[Slides in Turkish](https://github.com/Dioganos/bauntek-2026-unity-egitimi/tree/main/sunum) · [Unity project](https://github.com/Dioganos/bauntek-2026-unity-egitimi/tree/main/JamDemo)
+
+<br clear="both">
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+### <img src="./assets/stack.svg" width="24" alt=""> Tech stack
+
+<table>
+<tr><td><strong>Games</strong></td><td><code>Unity 6</code> <code>C#</code> <code>URP</code> <code>Shader Graph</code> <code>DOTween</code></td></tr>
+<tr><td><strong>Web &amp; playables</strong></td><td><code>TypeScript</code> <code>PixiJS</code> <code>Three.js</code> <code>GSAP</code> <code>GLSL</code> <code>Playworks / Luna</code></td></tr>
+<tr><td><strong>Desktop</strong></td><td><code>Rust</code> <code>Tauri</code></td></tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Dioganos?tab=repositories"><img src="./assets/languages.svg" width="410" alt="Primary languages of 25 public non-fork repositories in December 2026. HTML 9, JavaScript 4, Python 4, C# 3, Java 3, C++ 1, TypeScript 1."></a>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=xy3AcmW0lrQ"><img src="./assets/now-playing.svg" width="360" alt="Now playing · Djo — End of Beginning on YouTube"></a>
+</p>
+
+
