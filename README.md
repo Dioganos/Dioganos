@@ -45,9 +45,9 @@ Ben Emircan. İstanbul’da web ve mobil oyunlar geliştiriyorum.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### <img src="./assets/books.svg" width="24" alt=""> Teaching material
-
 <a href="https://github.com/Dioganos/bauntek-2026-unity-egitimi"><img src="./assets/bauntek.svg" width="38%" align="right" alt="BAUNTEK 2026 · Unity game development workshop"></a>
+
+### <img src="./assets/books.svg" width="24" alt=""> Teaching material
 
 I taught Unity and AI-assisted game development at [**BAUNTEK 2026**](https://github.com/Dioganos/bauntek-2026-unity-egitimi), a two-day workshop at Balıkesir Teknokent. The project includes eight demo scenes, from building a health bar to animating water with shaders.
 
